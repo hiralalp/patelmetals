@@ -1101,7 +1101,7 @@ h6,
 }
 .brand-logo {
     width: 100%;
-    max-width: 480px;
+    max-width: 640px;
     height: auto;
 }
 .need-help-label {
@@ -1127,10 +1127,15 @@ h6,
 .navbar .navbar-toggler {
     margin-left: auto;
 }
+/* Center the main menu links in the header strip */
+.navbar .navbar-nav {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
 
 @media (max-width: 575.98px) {
     .brand-logo {
-        max-width: 260px;
+        max-width: 320px;
     }
 }
 
