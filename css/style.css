@@ -1133,9 +1133,21 @@ h6,
     margin-right: auto !important;
 }
 
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
+    /* NEED HELP is hidden on mobile, so let the logo take the full width */
+    .brand-bar .row > .col-7 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+        text-align: center;
+    }
+    .brand-bar .brand-logo-link {
+        display: block;
+        width: 100%;
+    }
     .brand-logo {
-        max-width: 320px;
+        max-width: 100%;
+        width: 100%;
     }
 }
 
